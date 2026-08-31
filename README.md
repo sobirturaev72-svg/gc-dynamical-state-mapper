@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/1352440804.svg)](https://doi.org/10.5281/zenodo.22209474)
 # RASTI GC Dynamical State Mapper - Zenodo Release Candidate v1.0.0
 
 This archive is the reproducibility/data release candidate associated with the
